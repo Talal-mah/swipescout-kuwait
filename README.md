@@ -17,7 +17,7 @@
 
 ## What is covered
 
-776 offers, collected on 29 December 2026 from the public websites of National Bank of Kuwait, Kuwait Finance House, Gulf Bank, Burgan Bank, Boubyan Bank, Commercial Bank of Kuwait, ABK, Warba Bank.
+607 offers, collected on 01 January 2027 from the public websites of National Bank of Kuwait, Kuwait Finance House, Gulf Bank, Burgan Bank, Boubyan Bank, Commercial Bank of Kuwait, ABK, Warba Bank.
 Coverage is partial and differs by bank.
 
 > [!IMPORTANT]
